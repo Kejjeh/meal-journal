@@ -1,0 +1,16 @@
+name = "meal-journal"
+main = "index.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+ORIGIN = "https://kejjeh.github.io"
+
+[[durable_objects.bindings]]
+name = "HOME"
+class_name = "Kitchen"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Kitchen"]
